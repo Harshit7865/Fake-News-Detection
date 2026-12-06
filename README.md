@@ -63,4 +63,7 @@ These scores are on the same dataset the model was trained on. Performance on ne
 - High accuracy on this dataset does not mean high accuracy on real-world news.
 
 ## Screenshots
-Add screenshots of the Predict tab and History tab in a `screenshots/` folder and link them here.
+<img width="1917" height="1020" alt="Screenshot 2026-12-06 175622" src="https://github.com/user-attachments/assets/2311c3ef-9964-4057-9936-8ecaa25bb4e8" />
+<img width="1917" height="1016" alt="Screenshot 2026-12-06 175639" src="https://github.com/user-attachments/assets/39fd08bc-9b72-40a3-af76-8a7f07339c8b" />
+<img width="1917" height="1021" alt="Screenshot 2026-12-06 175655" src="https://github.com/user-attachments/assets/73f41844-68ee-4af3-899e-cb1a2bee6c4c" />
+
