@@ -42,7 +42,18 @@ streamlit run app.py
 If PowerShell blocks activation: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, then try again.
 
 ## Results
-Add your own numbers here after training (see `model/metrics.json`) and put the confusion matrix image from `model/confusion_matrix.png`.
+Evaluated on a held-out 20% test set:
+
+| Metric | Score |
+|--------|-------|
+| Accuracy | 97.61% |
+| Precision | 97.23% |
+| Recall | 98.40% |
+| F1-score | 97.81% |
+
+![Confusion Matrix](model/confusion_matrix.png)
+
+These scores are on the same dataset the model was trained on. Performance on news from other countries, topics or years is expected to be lower (see Limitations).
 
 ## Limitations
 - **Dataset bias:** mostly US political news from 2016-2017; the model may do poorly on other topics, regions, languages or years.
